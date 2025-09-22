@@ -1,0 +1,16 @@
+#livros-page {
+    padding: 20px;
+}
+
+.livros-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.livro-list {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
